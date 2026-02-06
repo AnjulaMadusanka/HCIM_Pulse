@@ -41,3 +41,4 @@ build
 
 # dotenv environment variables file
 .env
+.env.dist
