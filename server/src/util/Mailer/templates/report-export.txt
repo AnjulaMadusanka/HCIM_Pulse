@@ -1,0 +1,2 @@
+Hi {{firstName}}
+This message is sent to you because you have requested the {{jobStatus}} {{reportName}} on {{timestamp}}.Please download the attachment to view the report. 

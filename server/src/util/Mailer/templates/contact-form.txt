@@ -1,0 +1,6 @@
+Contact:
+
+Name: {{ name }}
+Email: {{ email }}
+Telephone: {{ phone }}
+Message: {{ message }}

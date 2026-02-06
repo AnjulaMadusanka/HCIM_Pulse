@@ -1,0 +1,4 @@
+Please click this link to confirm your email:
+{{ confirmationUrl }} 
+Please use following credentials to login hcimly:
+{{ email }} {{ password }}

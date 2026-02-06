@@ -1,0 +1,109 @@
+<!-- Create a copy of this base template as required to generate a new email template  -->
+
+<body style="font-family: arial, Helvetica;
+    background-color: #ffffff;
+    max-width: 600px;
+    margin:0px auto;
+    border-radius: 5px;
+    padding:1%;
+    color:#3f3f3f;
+    border: 1px solid #D9D9D9;">
+    <!-- Wrapper -->
+    <div id="wrapper" style="background-color: #ffffff; ">
+        <header>
+            <div id="logo" style="text-align: center;">
+                <img style="max-width: 43%; text-align: center; margin-top:25px;"
+                    src='{{websiteLogo}}' />
+            </div>
+        </header>
+        <!-- Content -->
+        <!-- Enter your HTML templated content here. -->
+        <p
+        style="text-align: center; margin-left:5%; margin-right:5%; font-size:0.95rem; color:#3f3f3f; font-weight: 400;">
+        Hi {{ name }}</p>
+        <p
+            style="text-align: center; margin-left:5%; margin-right:5%; font-size:0.95rem; color:#3f3f3f; font-weight: 600;">
+            Welcome to {{ websiteName }}</p>
+        <p
+            style="text-align: center; margin-top: 15px;  margin-left:5%; margin-right:5%; font-size:0.75rem; color:#3f3f3f">
+            You are receiving this message because your company administrator has invited you to use {{ websiteName }}. Click on the button below to confirm your email and login</a>.
+        </p>
+        <p style="text-align: center; margin-top: 15px;  margin-left:5%; margin-right:5%; font-size:0.75rem; color:#3f3f3f">
+            <a style="background: #0d7685;
+            background: linear-gradient(180deg, #0d7685 0%, #0d7685 35%);
+            border-radius:5px;
+            color:#ffffff;
+            display:inline-block;
+            font-family:Arial;
+            font-size:14px;
+            font-weight:bold;
+            line-height:34px;
+            text-align:center;
+            text-decoration:none;
+            width:156px;
+            -webkit-text-size-adjust:none;
+            letter-spacing: 0.2px" class="btn" href="{{ url }}" target="_blank">Confirm Email</a>
+        </p>
+        <p
+            style="text-align: center; margin-top: 15px;  margin-left:5%; margin-right:5%; font-size:0.75rem; color:#3f3f3f; font-weight: 550">
+            Use following credentials to log in to {{ websiteName }}
+        </p>
+        <ul class="social" style="text-align: center; text-align: left; margin: 1.2% 5% 2% 0; list-style:none; font-size:0.8rem;">
+            <li style="text-align: center; font-size:0.75rem; color:#3f3f3f; font-weight: 600;" >
+                Email:
+                {{email}}
+            </li>
+            <li style="text-align: center; font-size:0.75rem; color:#3f3f3f; font-weight: 600;">Password:
+                {{password}}
+            </li>
+        </ul>
+        <br />
+        <br />
+        <!-- End Content -->
+        <div class="line" class="line"
+            style="clear: both; height: 1px; background-color: #D9D9D9; margin-left:5%; margin-right:5%;"></div>
+        <!-- Footer -->
+        <div class="one-col" style="margin-top:25px; padding-bottom: 30px;">
+            <div style="margin-top: 20px;">
+                <div class="two-col">
+                    <a href="{{ clientHost }}" style="text-decoration: none;
+                        font-size:0.6rem;
+                        color:#3967af;
+                        margin-left:5%;
+                        margin-top: 10px;
+                        float: left;">
+                        {{ websiteName }}
+                    </a>
+                </div>
+                <div class="two-col">
+                    <div class="social" style="float: right; margin: 1.2% 5% 2% 0; list-style:none; font-size:0.5rem;">
+                        This is an auto-generated email. Please do not respond to this message. Thank you
+                    </div>
+                </div>
+                <!-- <div class="two-col">
+                    <ul class="social" style="float: right; margin: 1.2% 5% 2% 0; list-style:none; font-size:0.8rem;">
+                        <li style="display: inline;">
+                            <a href="https://www.facebook.com/hcimly-632185054076054" target="_blank"
+                                style="text-decoration: none;">
+                                <img style="max-width:25px; color:aqua" src='https://hcimv2.s3.us-east-2.amazonaws.com/static-img/facebook.png' />
+                            </a>
+                        </li>
+                        <li style="display: inline;">
+                            <a href="#" target="_blank" style="text-decoration: none;">
+                                <img style="max-width:25px;" src="https://hcimv2.s3.us-east-2.amazonaws.com/static-img/instagram.png" />
+                            </a>
+                        </li>
+                        <li style="display: inline;">
+                            <a href="https://www.linkedin.com/company/hcimly/?viewAsMember=true" target="_blank"
+                                style="text-decoration: none;">
+                                <img style="max-width:25px;" src="https://hcimv2.s3.us-east-2.amazonaws.com/static-img/linkedin.png" />
+                            </a>
+                        </li>
+                    </ul>
+                </div> -->
+            </div>
+        </div>
+        <!-- End Footer -->
+    </div>
+    <!-- End wrapper-->
+</body>

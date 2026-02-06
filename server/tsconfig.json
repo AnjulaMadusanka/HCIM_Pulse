@@ -1,0 +1,48 @@
+{
+    "compilerOptions": {
+        /* Basic Options */
+        "target": "ES6",
+        "module": "commonjs",
+        "allowJs": true,
+        "lib": ["ES6", "ES2017", "ESNext", "ESNext.AsyncIterable", "webworker"],
+        "outDir": "dist",
+        "declaration": true,
+        "sourceMap": true,
+        "removeComments": true,
+
+        /* Strict Type-Checking Options */
+        "strict": true,
+        "noImplicitAny": true,
+        "strictFunctionTypes": true,
+
+        /* Additional Checks */
+        "noUnusedLocals": true,
+        "noUnusedParameters": true,
+        "noFallthroughCasesInSwitch": true,
+        "noImplicitReturns": true,
+        "noImplicitThis": true,
+
+        /* Module Resolution Options */
+        "esModuleInterop": true,
+        "moduleResolution": "node",
+        "baseUrl": "src" /* Base directory to resolve non-absolute module names. */,
+        "paths": {
+            "api": ["api/index", "api/*"],
+            "auth": ["auth/*"],
+            "config": ["config/*"],
+            "controllers": ["controllers/index", "controllers/*"],
+            "database": ["database/index", "database/*"],
+            "helpers": ["helpers/*"],
+            "modules": ["modules/index", "modules/*"],
+            "util": ["util/*"],
+            "queues": ["queues/index", "queues/*"],
+            "validators": ["validators/index", "validators/*"]
+        },
+        "typeRoots": [
+            "./src/types",
+            "node_modules/@types",
+        ]
+    },
+    "include": ["src/**/*.ts"],
+    "exclude": ["node_modules", "dist"]
+}
